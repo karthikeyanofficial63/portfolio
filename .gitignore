@@ -1,0 +1,12 @@
+# Hide all images
+*.jpg
+*.jpeg
+*.png
+*.ico
+*.webp
+*.svg
+
+# Hide image folders
+images/
+assets/images/
+public/images/
